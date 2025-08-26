@@ -1,0 +1,22 @@
+*.exe
+*.out
+.vscode/
+*.a
+*.dll
+*.so
+*.dylib
+*.def
+
+# Compiled object files
+*.o
+dll/*.o
+
+# Executables / output files
+*.exe
+*.out
+psw.*
+*.dll
+*.so
+*.dylib
+dll/*.a
+dll/*.def
